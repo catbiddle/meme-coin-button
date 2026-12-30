@@ -1,4 +1,9 @@
 [
+  {"id":77,"title":"Still adventuring","kind":"single","price":3,"sold":false,"pics":[["still-adventuring.jpg","a hiker with a red backpack crossing a snowy mountainside, with the words Still adventuring"]]},
+  {"id":78,"title":"Uh oh, full moon","kind":"single","price":3,"sold":false,"pics":[["full-moon.jpg","a full moon rising beside red desert cliffs, with the words Uh oh Full moon"]]},
+  {"id":79,"title":"Your brain on AI","kind":"single","price":3,"sold":false,"pics":[["brain-on-ai.jpg","a cartoon pink brain melting and dripping on a black background, with the words Your brain on AI"]]},
+  {"id":80,"title":"Wish I could Ask Jeeves","kind":"single","price":3,"sold":false,"pics":[["ask-jeeves.jpg","an old Ask Jeeves logo on black, with the words Wish I could"]]},
+  {"id":81,"title":"I'd rather be reading","kind":"single","price":3,"sold":false,"pics":[["rather-be-reading.jpg","a row of colorful book spines, with the words I'd rather be reading"]]},
   {"id":57,"title":"Salacious public libraries","kind":"poetry","price":3,"sold":false,"pics":[["salacious-libraries.jpg","a page of text blacked out in stripes, leaving the words salacious public libraries"]]},
   {"id":58,"title":"Involuntary spasms of drama","kind":"poetry","price":3,"sold":false,"pics":[["involuntary-spasm.jpg","a page of text blacked out in stripes, leaving the words involuntary spasms of drama"]]},
   {"id":59,"title":"Not a real capitalist","kind":"poetry","price":3,"sold":false,"pics":[["not-a-capitalist.jpg","a page of text blacked out in stripes, leaving the words not a real capitalist"]]},
